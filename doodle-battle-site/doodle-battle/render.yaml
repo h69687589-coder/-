@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: doodle-battle
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/info
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: DAILY_AI_LIMIT
+        value: "200"

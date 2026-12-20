@@ -1,0 +1,1 @@
+{ "name": "doodle-battle", "version": "1.0.0", "private": true, "description": "낙서 대전: 그림을 캐릭터로 만들어 자동으로 싸우는 게임", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=20.3" } }
